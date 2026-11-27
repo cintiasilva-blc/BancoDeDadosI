@@ -1,0 +1,3 @@
+-- 15: NOT NULL impede a inserção sem nome.
+-- Execute os testes comentados individualmente: devem gerar erro.
+-- INSERT INTO produto (preco,id_categoria) VALUES (100,1);

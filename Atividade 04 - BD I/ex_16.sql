@@ -1,0 +1,2 @@
+-- 16: CHECK impede preço negativo; registro não deve ser inserido.
+-- INSERT INTO produto (nome,preco,estoque,id_categoria) VALUES ('Monitor',-500,10,1);

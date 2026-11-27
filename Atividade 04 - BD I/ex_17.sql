@@ -1,0 +1,5 @@
+-- O cadastro não deve ser permitido: a categoria 9999 não existe.
+-- A chave estrangeira garante a integridade referencial.
+-- Execute este comando separadamente para verificar o erro:
+-- INSERT INTO produto (nome, preco, id_categoria)
+-- VALUES ('Monitor', 500, 9999);
